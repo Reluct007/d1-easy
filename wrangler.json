@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-04-01",
+  "main": "src/index.ts",
+  "name": "d1-easy",
+  "upload_source_maps": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "fac8085c-d6cc-4a0e-9d5e-718eee9327d6",
+      "database_name": "easyauto-d1"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
